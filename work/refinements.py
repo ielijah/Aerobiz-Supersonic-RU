@@ -51,8 +51,9 @@ def buttons():
  for p in (0x39736,0x39b80,0x39b9e,0x39c06,0x39c24):
   check(p,'4878 001e 4878 000e 4878 0001','4878 0020 4878 000e 4878 0000')
  for p in (0x39840,0x3986a,0x398b4):check(p,'4878 000f','4878 000e')
- # Do not let the city selection label use the abbreviated variant.
- check(0x8a2c,'0005e7e4','0005e680')
+ # Only the two-endpoint view still calls $88ea. Keep every letter but
+ # use the paired glyphs here so both names fit beside their flags.
+ check(0x8a2c,'0005e7e4','000ba000')
  check(0x2603a,'0011','0013')
  # The factory name and role together occupy columns 8 through 28.
  check(0x2d1cc,'4878 0014','4878 0016')

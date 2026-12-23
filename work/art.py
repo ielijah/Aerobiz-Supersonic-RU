@@ -126,6 +126,8 @@ def graphics():
  simple()
  for n in [0,1,2,3,4,5,6,7,8,9,10,11,12,13,15,18]:render(n)
  extra();captions()
+ import citypanel
+ citypanel.install()
  print('end',hex(loc))
 def extra():
  global loc

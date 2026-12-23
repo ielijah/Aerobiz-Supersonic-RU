@@ -2,7 +2,7 @@
 
 Неофициальный перевод американской версии игры для Sega Mega Drive / Genesis.
 
-**[Скачать IPS-патч](release/Aerobiz%20Supersonic%20%28USA%20to%20RU%29.ips?raw=1)** · [Скачать отчёт со 134 снимками](release/Report.html?raw=1)
+**[Скачать IPS-патч](release/Aerobiz%20Supersonic%20%28USA%20to%20RU%29.ips?raw=1)** · **[Руководство на русском (PDF, 62 страницы)](https://raw.githubusercontent.com/ielijah/Aerobiz-Supersonic-RU/main/docs/Aerobiz-Supersonic-RU.pdf)** · [Скачать отчёт со 134 снимками](release/Report.html?raw=1)
 
 ![Заставка](release/artwork/TitleScreen.png) ![Меню](release/artwork/MenuScreen.png)
 

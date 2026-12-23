@@ -8,8 +8,8 @@ from pathlib import Path
 
 PATCH = Path(__file__).resolve().parent / "release" / "Aerobiz Supersonic (USA to RU).ips"
 USA_SHA256 = "d1d12c8696baf50b62d6a6e82f167915305ee39296c0124a148fcd4b28581561"
-IPS_SHA256 = "6f1c7fb1aef37773ca1fd8d049cf401da9bcd82ce74421c15281b13fb3a85226"
-RUS_SHA256 = "ac6f2f71dca6066de961519764fa2cc71fd3f7a7067030dbebf923dead818c5c"
+IPS_SHA256 = "2728aa46faf020cfb689f61a08d007f0cc599e030e3c5f62bb0e8c609f96c80f"
+RUS_SHA256 = "32774600d53b46af53f4c3c5abcf37c595563868cc9efeab646b745c63f0e577"
 
 
 def apply_translation(original: bytes) -> bytes:

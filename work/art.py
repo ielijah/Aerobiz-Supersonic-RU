@@ -115,8 +115,9 @@ def simple():
   g=Grid(unpack(p),8)
   regionart.label(g,s)
   packart(p,b''.join(g.tiles()))
- from refinements import buttons
+ from refinements import buttons,fast_fades
  buttons()
+ fast_fades()
 def graphics():
  global loc
  loc=0xc2000

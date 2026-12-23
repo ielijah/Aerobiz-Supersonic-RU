@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.ips binary
+*.png binary
+*.html text eol=lf

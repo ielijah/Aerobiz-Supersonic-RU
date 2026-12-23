@@ -1,0 +1,45 @@
+# Личные образы игры и файлы эмулятора
+*.gen
+*.smd
+*.bin
+*.rom
+*.srm
+*.state
+*.sav
+/Aerobiz*.md
+*.zip
+*.7z
+*.dll
+__pycache__/
+.venv/
+.env*
+/tmp/
+/output/
+/build/
+
+# В рабочей папке также находятся дампы и промежуточные кадры.
+/work/*
+!/work/art.py
+!/work/build.py
+!/work/gfx.py
+!/work/maps.py
+!/work/menuart.py
+!/work/refinements.py
+!/work/regionart.py
+!/work/routepointer.py
+!/work/source.py
+!/work/titlepack.py
+!/work/vram.py
+!/work/ru.json
+!/work/fix.json
+!/work/v3/
+/work/v3/*
+!/work/v3/md.cjs
+!/work/v3/md.json
+
+# В локальной выдаче также лежат готовый ROM и его контрольные суммы.
+/release/*
+!/release/*.ips
+!/release/Report.html
+!/release/artwork/
+node_modules/

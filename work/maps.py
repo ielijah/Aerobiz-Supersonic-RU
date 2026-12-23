@@ -1,0 +1,17 @@
+from gfx import *
+from build import *
+maps=[(0x490a2,0x301,0x48f82,24,6),(0x9dd9e,0x1f1,0x71798,30,3),(0x9e504,0x11,0x7194c,10,14),(0x9e986,0x10f,0x71a64,32,11),(0x9ec86,0x10f,0x71d24,18,15),(0x9ef66,0x342,0x71f40,22,2),(0x9f15a,0x3cd,0x71f98,5,4),(0x9f22a,0x3cd,0x71f98,5,4),(0x9f322,0x3cd,0x71f98,5,4),(0x9f410,0x375,0x71fc0,30,23),(0x9f73a,0x324,0x72524,9,10),(0x9f82e,0x109,0x725d8,8,8),(0x9fb08,0x3e1,0x72658,3,6),(0x9fbdc,0x5b,0x7267c,28,18),(0xa1040,1,0x72e5c,32,18),(0xa1924,0x110,0x73318,16,3),(0xa1a00,0x30f,0x73378,12,5),(0x9cc24,0x694,0x70f58,8,2),(0x9cd8e,0x6b4,0x70f78,14,8),(0x9cfc2,0x101,0x73480,12,5)]
+def tilemap(p,first,m,w,h,src=base):
+ tiles=unpack(p,src)
+ idx=[(x&2047)-first for x in struct.unpack_from('>'+str(w*h)+'H',src,m)]
+ return tiles,idx
+def plot(ms):
+ out=b''
+ for p,first,m,w,h in ms:
+  tiles,idx=tilemap(p,first,m,w,h)
+  print(hex(p),len(tiles)//32,min(idx),max(idx),len(set(idx)),end='; ')
+  for y in range(h):
+   out+=b''.join(tiles[32*i:32*i+32] if 0<=i<len(tiles)//32 else b'\0'*32 for i in idx[y*w:y*w+w])+bytes((32-w)*32)
+  out+=bytes(1024)
+ sheet(out,'maps',0,len(out)//32,32,2)
+if __name__=='__main__':plot(maps)

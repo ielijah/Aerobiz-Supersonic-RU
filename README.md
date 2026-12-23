@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="release/artwork/Aerobiz-RU.png" alt="Аэробиз — Сверхзвук" width="720">
+</p>
+
 # Aerobiz Supersonic на русском
 
 Неофициальный перевод американской версии игры для Sega Mega Drive / Genesis.
